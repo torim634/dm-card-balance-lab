@@ -1,0 +1,1070 @@
+{
+  "snapshotDate": "2026-12-14",
+  "sources": [
+    {
+      "id": "card-search",
+      "title": "公式カード検索",
+      "url": "https://dm.takaratomy.co.jp/card/",
+      "publisher": "タカラトミー",
+      "description": "カード名、面ごとの基本情報、能力と同名カードの収録商品を確認できます。",
+      "group": "official"
+    },
+    {
+      "id": "products",
+      "title": "公式商品情報",
+      "url": "https://dm.takaratomy.co.jp/product/",
+      "publisher": "タカラトミー",
+      "description": "商品コード、一般発売日、カードリストへのリンク。先行配布日は個別に照合が必要です。",
+      "group": "official"
+    },
+    {
+      "id": "reg-current",
+      "title": "現行の殿堂レギュレーション",
+      "url": "https://dm.takaratomy.co.jp/rule/regulation/",
+      "publisher": "タカラトミー",
+      "description": "2026年8月10日適用の区分、変更・解除、および現行一覧。",
+      "group": "official"
+    },
+    {
+      "id": "reg-2207",
+      "title": "殿堂レギュレーション 2022年7月",
+      "url": "https://dm.takaratomy.co.jp/img/202207regulation.pdf",
+      "publisher": "タカラトミー",
+      "description": "旧版の公式資料。規制解除を当時の発表で確認できます。",
+      "group": "official"
+    },
+    {
+      "id": "reg-2503",
+      "title": "殿堂レギュレーション 2025年3月",
+      "url": "https://dm.takaratomy.co.jp/img/regulation/2503/202503regulation.pdf",
+      "publisher": "タカラトミー",
+      "description": "旧版の公式資料。3月10日の適用日に対応します。",
+      "group": "official"
+    },
+    {
+      "id": "reg-2508",
+      "title": "殿堂レギュレーション 2025年8月",
+      "url": "https://dm.takaratomy.co.jp/img/regulation/2508/202508regulation.pdf",
+      "publisher": "タカラトミー",
+      "description": "旧版の公式資料。8月12日の適用日に対応します。",
+      "group": "official"
+    },
+    {
+      "id": "reg-2603",
+      "title": "殿堂レギュレーション 2026年3月",
+      "url": "https://dm.takaratomy.co.jp/img/regulation/2603/202603regulation.pdf",
+      "publisher": "タカラトミー",
+      "description": "旧版の公式資料。3月16日の適用日に対応します。",
+      "group": "official"
+    },
+    {
+      "id": "meta-example",
+      "title": "公式メタゲームブレイクダウン",
+      "url": "https://dm.takaratomy.co.jp/coverage/dmgp2026-2nda_meta2/",
+      "publisher": "タカラトミー",
+      "description": "公開範囲は大会記事ごとに異なります。この例は本戦TOP256のアーキタイプ分布です。",
+      "group": "official"
+    },
+    {
+      "id": "dmp",
+      "title": "DMPランキング",
+      "url": "https://dm.takaratomy.co.jp/dmp_ranking-3/",
+      "publisher": "タカラトミー",
+      "description": "選手ランキングや集計期間を確認できます。カード単位の全参加者採用データは確認できませんでした。",
+      "group": "official"
+    },
+    {
+      "id": "wiki",
+      "title": "デュエル・マスターズ Wiki 規制解除履歴",
+      "url": "https://dmwiki.net/%E6%AE%BF%E5%A0%82%E8%A7%A3%E9%99%A4",
+      "publisher": "デュエル・マスターズ Wiki",
+      "description": "コミュニティ編集の履歴です。日付の照合候補として参照しています。",
+      "group": "secondary"
+    },
+    {
+      "id": "vendor",
+      "title": "Vendor Tools 日本版カードAPI",
+      "url": "https://api.vendortools.net/games/duel-masters-japan-tcg-api",
+      "publisher": "Vendor Tools",
+      "description": "APIキーが必要なカードカタログ。再配布・競合用途等の条件を確認し、初期データには使用していません。",
+      "group": "secondary"
+    },
+    {
+      "id": "tt-policy",
+      "title": "タカラトミー サイト利用条件",
+      "url": "https://www.takaratomy.co.jp/utility/sitepolicy/",
+      "publisher": "タカラトミー",
+      "description": "ウェブデータの権利および利用条件。",
+      "group": "policy"
+    },
+    {
+      "id": "wizards-policy",
+      "title": "Wizards ファンコンテンツ・ポリシー",
+      "url": "https://company.wizards.com/ja/legal/fancontentpolicy",
+      "publisher": "Wizards of the Coast",
+      "description": "無料公開、非公式の明示、逐語的な再掲載等の制限。",
+      "group": "policy"
+    },
+    {
+      "id": "bunka",
+      "title": "文化庁 著作物と事実データ",
+      "url": "https://www.bunka.go.jp/seisaku/chosakuken/seidokaisetsu/chosakukensha_fumei/",
+      "publisher": "文化庁",
+      "description": "著作物の範囲と単なる事実・データについての説明。",
+      "group": "policy"
+    },
+    {
+      "id": "set-dm23-ex1",
+      "title": "DM23-EX1 商品情報",
+      "url": "https://dm.takaratomy.co.jp/product/dm23ex1/",
+      "publisher": "タカラトミー",
+      "description": "収録商品の発売日やカードリストを確認できます。",
+      "group": "official"
+    },
+    {
+      "id": "set-dm26-bd1",
+      "title": "DM26-BD1 商品情報",
+      "url": "https://dm.takaratomy.co.jp/product/dm26bd1/",
+      "publisher": "タカラトミー",
+      "description": "収録商品の発売日やカードリストを確認できます。",
+      "group": "official"
+    },
+    {
+      "id": "set-dmex-17",
+      "title": "DMEX-17 商品情報",
+      "url": "https://dm.takaratomy.co.jp/product/dmex17/",
+      "publisher": "タカラトミー",
+      "description": "収録商品の発売日やカードリストを確認できます。",
+      "group": "official"
+    },
+    {
+      "id": "set-dm23-rp3",
+      "title": "DM23-RP3 商品情報",
+      "url": "https://dm.takaratomy.co.jp/product/dm23rp3/",
+      "publisher": "タカラトミー",
+      "description": "収録商品の発売日やカードリストを確認できます。",
+      "group": "official"
+    },
+    {
+      "id": "set-dm26-ex3",
+      "title": "DM26-EX3 商品情報",
+      "url": "https://dm.takaratomy.co.jp/product/dm26ex3/",
+      "publisher": "タカラトミー",
+      "description": "収録商品の発売日やカードリストを確認できます。",
+      "group": "official"
+    },
+    {
+      "id": "set-dm23-rp2",
+      "title": "DM23-RP2 商品情報",
+      "url": "https://dm.takaratomy.co.jp/product/dm23rp2/",
+      "publisher": "タカラトミー",
+      "description": "収録商品の発売日やカードリストを確認できます。",
+      "group": "official"
+    },
+    {
+      "id": "set-dm25-rp1",
+      "title": "DM25-RP1 商品情報",
+      "url": "https://dm.takaratomy.co.jp/product/dm25rp1/",
+      "publisher": "タカラトミー",
+      "description": "収録商品の発売日やカードリストを確認できます。",
+      "group": "official"
+    },
+    {
+      "id": "set-dm23-ex3",
+      "title": "DM23-EX3 商品情報",
+      "url": "https://dm.takaratomy.co.jp/product/dm23ex3/",
+      "publisher": "タカラトミー",
+      "description": "収録商品の発売日やカードリストを確認できます。",
+      "group": "official"
+    },
+    {
+      "id": "set-dm23-bd7",
+      "title": "DM23-BD7 商品情報",
+      "url": "https://dm.takaratomy.co.jp/product/dm23bd7/",
+      "publisher": "タカラトミー",
+      "description": "収録商品の発売日やカードリストを確認できます。",
+      "group": "official"
+    },
+    {
+      "id": "set-dmrp-01",
+      "title": "DMRP-01 商品情報",
+      "url": "https://dm.takaratomy.co.jp/product/dmrp01/",
+      "publisher": "タカラトミー",
+      "description": "収録商品の発売日やカードリストを確認できます。",
+      "group": "official"
+    },
+    {
+      "id": "set-dm26-rp1",
+      "title": "DM26-RP1 商品情報",
+      "url": "https://dm.takaratomy.co.jp/product/dm26rp1/",
+      "publisher": "タカラトミー",
+      "description": "収録商品の発売日やカードリストを確認できます。",
+      "group": "official"
+    },
+    {
+      "id": "set-dm26-sd1",
+      "title": "DM26-SD1 商品情報",
+      "url": "https://dm.takaratomy.co.jp/product/dm26sd1/",
+      "publisher": "タカラトミー",
+      "description": "収録商品の発売日やカードリストを確認できます。",
+      "group": "official"
+    },
+    {
+      "id": "set-dmrp-11",
+      "title": "DMRP-11 商品情報",
+      "url": "https://dm.takaratomy.co.jp/product/dmrp11/",
+      "publisher": "タカラトミー",
+      "description": "収録商品の発売日やカードリストを確認できます。",
+      "group": "official"
+    },
+    {
+      "id": "set-dm25-rp4",
+      "title": "DM25-RP4 商品情報",
+      "url": "https://dm.takaratomy.co.jp/product/dm25rp4/",
+      "publisher": "タカラトミー",
+      "description": "収録商品の発売日やカードリストを確認できます。",
+      "group": "official"
+    },
+    {
+      "id": "set-dm23-ex2",
+      "title": "DM23-EX2 商品情報",
+      "url": "https://dm.takaratomy.co.jp/product/dm23ex2/",
+      "publisher": "タカラトミー",
+      "description": "収録商品の発売日やカードリストを確認できます。",
+      "group": "official"
+    },
+    {
+      "id": "set-dm24-ex1",
+      "title": "DM24-EX1 商品情報",
+      "url": "https://dm.takaratomy.co.jp/product/dm24ex1/",
+      "publisher": "タカラトミー",
+      "description": "収録商品の発売日やカードリストを確認できます。",
+      "group": "official"
+    },
+    {
+      "id": "set-dm22-rp2",
+      "title": "DM22-RP2 商品情報",
+      "url": "https://dm.takaratomy.co.jp/product/dm22rp2/",
+      "publisher": "タカラトミー",
+      "description": "収録商品の発売日やカードリストを確認できます。",
+      "group": "official"
+    },
+    {
+      "id": "set-dm26-ex2",
+      "title": "DM26-EX2 商品情報",
+      "url": "https://dm.takaratomy.co.jp/product/dm26ex2/",
+      "publisher": "タカラトミー",
+      "description": "収録商品の発売日やカードリストを確認できます。",
+      "group": "official"
+    },
+    {
+      "id": "set-dm25-ex1",
+      "title": "DM25-EX1 商品情報",
+      "url": "https://dm.takaratomy.co.jp/product/dm25ex1/",
+      "publisher": "タカラトミー",
+      "description": "収録商品の発売日やカードリストを確認できます。",
+      "group": "official"
+    },
+    {
+      "id": "set-dm23-rp2x",
+      "title": "DM23-RP2X 商品情報",
+      "url": "https://dm.takaratomy.co.jp/product/dm23rp2x/",
+      "publisher": "タカラトミー",
+      "description": "収録商品の発売日やカードリストを確認できます。",
+      "group": "official"
+    },
+    {
+      "id": "set-dm25-ex3",
+      "title": "DM25-EX3 商品情報",
+      "url": "https://dm.takaratomy.co.jp/product/dm25ex3/",
+      "publisher": "タカラトミー",
+      "description": "収録商品の発売日やカードリストを確認できます。",
+      "group": "official"
+    },
+    {
+      "id": "set-dm23-rp4",
+      "title": "DM23-RP4 商品情報",
+      "url": "https://dm.takaratomy.co.jp/product/dm23rp4/",
+      "publisher": "タカラトミー",
+      "description": "収録商品の発売日やカードリストを確認できます。",
+      "group": "official"
+    },
+    {
+      "id": "set-dmbd-10",
+      "title": "DMBD-10 商品情報",
+      "url": "https://dm.takaratomy.co.jp/product/dmbd10/",
+      "publisher": "タカラトミー",
+      "description": "収録商品の発売日やカードリストを確認できます。",
+      "group": "official"
+    },
+    {
+      "id": "set-dm26-rp3",
+      "title": "DM26-RP3 商品情報",
+      "url": "https://dm.takaratomy.co.jp/product/dm26rp3/",
+      "publisher": "タカラトミー",
+      "description": "収録商品の発売日やカードリストを確認できます。",
+      "group": "official"
+    },
+    {
+      "id": "set-dm22-ex2",
+      "title": "DM22-EX2 商品情報",
+      "url": "https://dm.takaratomy.co.jp/product/dm22ex2/",
+      "publisher": "タカラトミー",
+      "description": "収録商品の発売日やカードリストを確認できます。",
+      "group": "official"
+    },
+    {
+      "id": "set-dm24-rp3",
+      "title": "DM24-RP3 商品情報",
+      "url": "https://dm.takaratomy.co.jp/product/dm24rp3/",
+      "publisher": "タカラトミー",
+      "description": "収録商品の発売日やカードリストを確認できます。",
+      "group": "official"
+    },
+    {
+      "id": "set-dm25-rp2",
+      "title": "DM25-RP2 商品情報",
+      "url": "https://dm.takaratomy.co.jp/product/dm25rp2/",
+      "publisher": "タカラトミー",
+      "description": "収録商品の発売日やカードリストを確認できます。",
+      "group": "official"
+    },
+    {
+      "id": "set-dm26-rp2",
+      "title": "DM26-RP2 商品情報",
+      "url": "https://dm.takaratomy.co.jp/product/dm26rp2/",
+      "publisher": "タカラトミー",
+      "description": "収録商品の発売日やカードリストを確認できます。",
+      "group": "official"
+    },
+    {
+      "id": "set-dm24-rp1",
+      "title": "DM24-RP1 商品情報",
+      "url": "https://dm.takaratomy.co.jp/product/dm24rp1/",
+      "publisher": "タカラトミー",
+      "description": "収録商品の発売日やカードリストを確認できます。",
+      "group": "official"
+    },
+    {
+      "id": "set-dmrp-22",
+      "title": "DMRP-22 商品情報",
+      "url": "https://dm.takaratomy.co.jp/product/dmrp22/",
+      "publisher": "タカラトミー",
+      "description": "収録商品の発売日やカードリストを確認できます。",
+      "group": "official"
+    },
+    {
+      "id": "event-dmgp2024b",
+      "title": "DMGP2024-1st Day2 TOP8デッキリスト",
+      "url": "https://dm.takaratomy.co.jp/coverage/dmgp2024b_decklist/",
+      "publisher": "タカラトミー",
+      "description": "TOP8チーム・選手ごとの24デッキ。対象カードのみメインデッキ採用を集計。",
+      "group": "official"
+    },
+    {
+      "id": "event-dmgp2024-2nda",
+      "title": "DMGP2024-2nd Day1 TOP8デッキリスト",
+      "url": "https://dm.takaratomy.co.jp/coverage/dmgp2024-2nda_decklist/",
+      "publisher": "タカラトミー",
+      "description": "TOP8・個人戦。対象カードのみメインデッキ採用を集計。",
+      "group": "official"
+    },
+    {
+      "id": "event-dmgp2024-2ndb",
+      "title": "DMGP2024-2nd Day2 TOP8デッキリスト",
+      "url": "https://dm.takaratomy.co.jp/coverage/dmgp2024-2ndb_decklist/",
+      "publisher": "タカラトミー",
+      "description": "TOP8・個人戦。対象カードのみメインデッキ採用を集計。",
+      "group": "official"
+    },
+    {
+      "id": "event-dmgp2025a",
+      "title": "DMGP2025-1st Day1 TOP8デッキリスト",
+      "url": "https://dm.takaratomy.co.jp/coverage/dmgp2025a_decklist/",
+      "publisher": "タカラトミー",
+      "description": "TOP8・個人戦。対象カードのみメインデッキ採用を集計。",
+      "group": "official"
+    },
+    {
+      "id": "event-dmgp2025b",
+      "title": "DMGP2025-1st Day2 TOP8デッキリスト",
+      "url": "https://dm.takaratomy.co.jp/coverage/dmgp2025b_decklist/",
+      "publisher": "タカラトミー",
+      "description": "TOP8・個人戦。対象カードのみメインデッキ採用を集計。",
+      "group": "official"
+    },
+    {
+      "id": "event-dmgp2025-2nda",
+      "title": "DMGP2025-2nd Day1 TOP8デッキリスト",
+      "url": "https://dm.takaratomy.co.jp/coverage/dmgp2025-2nda_deck/",
+      "publisher": "タカラトミー",
+      "description": "TOP8・個人戦。対象カードのみメインデッキ採用を集計。",
+      "group": "official"
+    },
+    {
+      "id": "event-dmgp2025-2ndb",
+      "title": "DMGP2025-2nd Day2 TOP8デッキリスト",
+      "url": "https://dm.takaratomy.co.jp/coverage/dmgp2025-2ndb_deck/",
+      "publisher": "タカラトミー",
+      "description": "TOP8チーム・選手ごとの24デッキ。対象カードのみメインデッキ採用を集計。",
+      "group": "official"
+    },
+    {
+      "id": "event-dmgp2026a",
+      "title": "DMGP2026-1st Day1 TOP8デッキリスト",
+      "url": "https://dm.takaratomy.co.jp/coverage/dmgp2026a_decklist/",
+      "publisher": "タカラトミー",
+      "description": "TOP8・個人戦。対象カードのみメインデッキ採用を集計。",
+      "group": "official"
+    },
+    {
+      "id": "event-dmgp2026b",
+      "title": "DMGP2026-1st Day2 TOP8デッキリスト",
+      "url": "https://dm.takaratomy.co.jp/coverage/dmgp2026b_decklist/",
+      "publisher": "タカラトミー",
+      "description": "TOP8・個人戦。対象カードのみメインデッキ採用を集計。",
+      "group": "official"
+    },
+    {
+      "id": "event-dmgp2026-2nda",
+      "title": "DMGP2026-2nd TOP8デッキリスト",
+      "url": "https://dm.takaratomy.co.jp/coverage/dmgp2026-2nda_decklist/",
+      "publisher": "タカラトミー",
+      "description": "TOP8・個人戦。対象カードのみメインデッキ採用を集計。",
+      "group": "official"
+    },
+    {
+      "id": "reg-2107",
+      "title": "殿堂レギュレーション 2021年7月",
+      "url": "https://dm.takaratomy.co.jp/img/202107regulation.pdf",
+      "publisher": "タカラトミー",
+      "group": "official",
+      "description": "7月1日適用。プレミアム殿堂から殿堂入りへ変更されたカードを確認できます。"
+    },
+    {
+      "id": "reg-2308",
+      "title": "殿堂レギュレーション 2023年8月",
+      "url": "https://dm.takaratomy.co.jp/img/regulation/2308/202308regulation.pdf",
+      "publisher": "タカラトミー",
+      "group": "official",
+      "description": "8月11日適用の公式資料。"
+    },
+    {
+      "id": "reg-2408",
+      "title": "殿堂レギュレーション 2024年8月",
+      "url": "https://dm.takaratomy.co.jp/img/regulation/2408/202408regulation.pdf",
+      "publisher": "タカラトミー",
+      "group": "official",
+      "description": "8月17日適用、一部解除は8月10日。"
+    },
+    {
+      "id": "reg-wiki-history",
+      "title": "殿堂施行の履歴",
+      "url": "https://dmwiki.net/%E6%AE%BF%E5%A0%82%E6%96%BD%E8%A1%8C%E3%81%AE%E5%B1%A5%E6%AD%B4",
+      "publisher": "デュエル・マスターズ Wiki",
+      "group": "secondary",
+      "description": "古い施行日と変更の経緯を確認するためのコミュニティ資料です。"
+    },
+    {
+      "id": "reg-1903-report",
+      "title": "2019年3月の殿堂改訂報道",
+      "url": "https://tocage.jp/pages/1548657662.html",
+      "publisher": "DuelPortal",
+      "group": "secondary",
+      "description": "3月1日施行の殿堂指定を伝える当時の報道です。"
+    },
+    {
+      "id": "vendor-terms",
+      "title": "Vendor Tools 利用規約",
+      "url": "https://vendortools.net/terms",
+      "publisher": "Vendor Tools",
+      "group": "policy",
+      "description": "競合目的でのAPI利用、カタログのミラー、大量データの再配布を制限しています。"
+    },
+    {
+      "id": "set-dm25-rp3",
+      "title": "DM25-RP3 商品情報",
+      "url": "https://dm.takaratomy.co.jp/product/dm25rp3/",
+      "publisher": "タカラトミー",
+      "group": "official",
+      "description": "商品の発売日・カードリストへのリンク。"
+    },
+    {
+      "id": "set-dm26-ex5",
+      "title": "DM26-EX5 商品情報",
+      "url": "https://dm.takaratomy.co.jp/product/dm26ex5/",
+      "publisher": "タカラトミー",
+      "group": "official",
+      "description": "商品の発売日・カードリストへのリンク。"
+    },
+    {
+      "id": "event-area26hk",
+      "title": "全国大会2026 北海道エリア予選 TOP16デッキリスト",
+      "url": "https://dm.takaratomy.co.jp/coverage/area26hk_deck/",
+      "publisher": "タカラトミー",
+      "group": "official",
+      "description": "個人戦16デッキ。メインデッキの確認対象カードを集計。"
+    },
+    {
+      "id": "event-area26-schedule",
+      "title": "全国大会2026 エリア予選 日程",
+      "url": "https://dm.takaratomy.co.jp/event/nationalconvention2026/preliminaries/",
+      "publisher": "タカラトミー",
+      "group": "official",
+      "description": "北海道エリア予選の開催日を確認した案内。"
+    },
+    {
+      "id": "reg-history-202612",
+      "title": "殿堂施行の履歴（2026年8月分まで）",
+      "url": "https://m.dmwiki.net/%E6%AE%BF%E5%A0%82%E6%96%BD%E8%A1%8C%E3%81%AE%E5%B1%A5%E6%AD%B4",
+      "publisher": "デュエル・マスターズ Wiki",
+      "group": "secondary",
+      "description": "2004年以降の施行日・規制区分の照合に使用したコミュニティ資料。現行区分は公式ページで確認しています。"
+    },
+    {
+      "id": "set-dm24-ex3",
+      "title": "DM24-EX3 商品情報",
+      "url": "https://dm.takaratomy.co.jp/product/dm24ex3/",
+      "group": "official",
+      "publisher": "タカラトミー",
+      "description": "カードの収録商品と商品発売日の確認。"
+    },
+    {
+      "id": "set-dm24-ex2",
+      "title": "DM24-EX2 商品情報",
+      "url": "https://dm.takaratomy.co.jp/product/dm24ex2/",
+      "group": "official",
+      "publisher": "タカラトミー",
+      "description": "カードの収録商品と商品発売日の確認。"
+    },
+    {
+      "id": "set-dm24-rp2",
+      "title": "DM24-RP2 商品情報",
+      "url": "https://dm.takaratomy.co.jp/product/dm24rp2/",
+      "group": "official",
+      "publisher": "タカラトミー",
+      "description": "カードの収録商品と商品発売日の確認。"
+    },
+    {
+      "id": "set-dm24-rp4",
+      "title": "DM24-RP4 商品情報",
+      "url": "https://dm.takaratomy.co.jp/product/dm24rp4/",
+      "group": "official",
+      "publisher": "タカラトミー",
+      "description": "カードの収録商品と商品発売日の確認。"
+    },
+    {
+      "id": "event-national-2024-original",
+      "title": "全国大会2024 日本一決定戦（オリジナル）",
+      "url": "https://dm.takaratomy.co.jp/coverage/dmnt24_decklist1/",
+      "publisher": "タカラトミー",
+      "group": "official",
+      "description": "全参加者のメインデッキ。公開リストの枚数を照合して使用しました。"
+    },
+    {
+      "id": "event-national-2024-advanced",
+      "title": "全国大会2024 日本一決定戦（アドバンス）",
+      "url": "https://dm.takaratomy.co.jp/coverage/dmnt24_decklist2/",
+      "publisher": "タカラトミー",
+      "group": "official",
+      "description": "全参加者のメインデッキ。公開リストの枚数を照合して使用しました。"
+    },
+    {
+      "id": "event-national-2025-original",
+      "title": "全国大会2025 日本一決定戦（オリジナル）",
+      "url": "https://dm.takaratomy.co.jp/coverage/dmnt25_deck1/",
+      "publisher": "タカラトミー",
+      "group": "official",
+      "description": "全参加者のメインデッキ。公開リストの枚数を照合して使用しました。"
+    },
+    {
+      "id": "event-dmgp2026-ultra-dream",
+      "title": "DMGP2026-2nd ウルトラCS ドリームブロック（オリジナル）",
+      "url": "https://dm.takaratomy.co.jp/coverage/dmgp2026-2ndb_decklist/",
+      "publisher": "タカラトミー",
+      "group": "official",
+      "description": "TOP8・個人戦のメインデッキ。公開リストの枚数を照合して使用しました。"
+    },
+    {
+      "id": "event-dmgp2026-ultra-nightmare",
+      "title": "DMGP2026-2nd ウルトラCS ナイトメアブロック（オリジナル）",
+      "url": "https://dm.takaratomy.co.jp/coverage/dmgp2026-2ndb_decklist2/",
+      "publisher": "タカラトミー",
+      "group": "official",
+      "description": "TOP8・個人戦のメインデッキ。公開リストの枚数を照合して使用しました。"
+    },
+    {
+      "id": "set-dm24-ex4",
+      "title": "DM24-EX4 商品情報",
+      "url": "https://dm.takaratomy.co.jp/product/dm24ex4/",
+      "group": "official",
+      "publisher": "タカラトミー",
+      "description": "カードの収録商品と商品発売日の確認。"
+    },
+    {
+      "id": "set-dm25-ex2",
+      "title": "DM25-EX2 商品情報",
+      "url": "https://dm.takaratomy.co.jp/product/dm25ex2/",
+      "group": "official",
+      "publisher": "タカラトミー",
+      "description": "カードの収録商品と商品発売日の確認。"
+    },
+    {
+      "id": "set-dm26-ex1",
+      "title": "DM26-EX1 商品情報",
+      "url": "https://dm.takaratomy.co.jp/product/dm26ex1/",
+      "group": "official",
+      "publisher": "タカラトミー",
+      "description": "カードの収録商品と商品発売日の確認。"
+    },
+    {
+      "id": "set-dm26-ex4",
+      "title": "DM26-EX4 商品情報",
+      "url": "https://dm.takaratomy.co.jp/product/dm26ex4/",
+      "group": "official",
+      "publisher": "タカラトミー",
+      "description": "カードの収録商品と商品発売日の確認。"
+    },
+    {
+      "id": "event-national-2023-original",
+      "title": "全国大会2023 日本一決定戦（オリジナル）",
+      "url": "https://dm.takaratomy.co.jp/coverage/dmnt23_decklist_o/",
+      "publisher": "タカラトミー",
+      "group": "official",
+      "description": "参加者の公開リストを確認できた 45 / 48 デッキのメインデッキ。公開リストの枚数を照合して使用しました。"
+    },
+    {
+      "id": "event-national-2023-advanced",
+      "title": "全国大会2023 日本一決定戦（アドバンス）",
+      "url": "https://dm.takaratomy.co.jp/coverage/dmnt23_decklist_a/",
+      "publisher": "タカラトミー",
+      "group": "official",
+      "description": "参加者の公開リストを確認できた 45 / 48 デッキのメインデッキ。公開リストの枚数を照合して使用しました。"
+    },
+    {
+      "id": "event-national-2025-advanced",
+      "title": "全国大会2025 日本一決定戦（アドバンス）",
+      "url": "https://dm.takaratomy.co.jp/coverage/dmnt25_deck2/",
+      "publisher": "タカラトミー",
+      "group": "official",
+      "description": "参加者の公開リストを確認できた 60 / 61 デッキのメインデッキ。公開リストの枚数を照合して使用しました。"
+    },
+    {
+      "id": "event-dmscs07-yokohama",
+      "title": "超CSⅦ横浜（オリジナル）",
+      "url": "https://dm.takaratomy.co.jp/coverage/dmscs07a_decklist/",
+      "publisher": "タカラトミー",
+      "group": "official",
+      "description": "TOP4チーム・選手ごとのデッキのメインデッキ。公開リストの枚数を照合して使用しました。"
+    },
+    {
+      "id": "event-dmscs07-hiroshima",
+      "title": "超CSⅦ広島（オリジナル）",
+      "url": "https://dm.takaratomy.co.jp/coverage/dmscs07b_decklist/",
+      "publisher": "タカラトミー",
+      "group": "official",
+      "description": "TOP8・個人戦のメインデッキ。公開リストの枚数を照合して使用しました。"
+    },
+    {
+      "id": "event-dmscs08-hokkaido",
+      "title": "超CSⅧ北海道（オリジナル）",
+      "url": "https://dm.takaratomy.co.jp/coverage/dmscs08a_deck/",
+      "publisher": "タカラトミー",
+      "group": "official",
+      "description": "TOP8・個人戦のメインデッキ。公開リストの枚数を照合して使用しました。"
+    },
+    {
+      "id": "event-dmscs08-osaka",
+      "title": "超CSⅧ大阪（オリジナル）",
+      "url": "https://dm.takaratomy.co.jp/coverage/dmscs08b_deck/",
+      "publisher": "タカラトミー",
+      "group": "official",
+      "description": "TOP4チーム・選手ごとのデッキのメインデッキ。公開リストの枚数を照合して使用しました。"
+    },
+    {
+      "id": "block-2024",
+      "title": "公式ブロック区分（2024年度）",
+      "url": "https://dm.takaratomy.co.jp/cls/creatorsletter55/",
+      "description": "2024年度を王道篇、2023年度をアビス・レボリューションとする公式説明。",
+      "publisher": "タカラトミー",
+      "group": "official"
+    },
+    {
+      "id": "block-2025",
+      "title": "公式ブロック区分（2025年度）",
+      "url": "https://dm.takaratomy.co.jp/event/nationalconvention2025/preliminaries/",
+      "description": "王道Wと王道篇を対象とする2025年度の2ブロック案内。",
+      "publisher": "タカラトミー",
+      "group": "official"
+    },
+    {
+      "id": "block-2026",
+      "title": "公式ブロック区分（2026年度）",
+      "url": "https://dm.takaratomy.co.jp/event/nationalconvention2026/preliminaries/",
+      "description": "逆札篇と王道Wを対象とする2026年度の2ブロック案内。",
+      "publisher": "タカラトミー",
+      "group": "official"
+    },
+    {
+      "id": "product-deck",
+      "title": "公式デッキ商品一覧",
+      "url": "https://dm.takaratomy.co.jp/product/deck/",
+      "description": "構築済みデッキの年度別商品コード、発売日、公式カードリスト。",
+      "publisher": "タカラトミー",
+      "group": "official"
+    },
+    {
+      "id": "set-dm25-ex4",
+      "title": "DM25-EX4 デュエル・マスターズTCG エピソード4 パンドラ・ウォーズ",
+      "url": "https://dm.takaratomy.co.jp/product/dm25ex4/",
+      "description": "商品の発売日とカードリスト。",
+      "publisher": "タカラトミー",
+      "group": "official"
+    },
+    {
+      "id": "set-dm23-rp4x",
+      "title": "DM23-RP4X デュエル・マスターズTCG アビス・レボリューション 第4弾「竜皇神爆輝」超刺激パック",
+      "url": "https://dm.takaratomy.co.jp/product/dm23rp4x/",
+      "description": "商品の発売日とカードリスト。",
+      "publisher": "タカラトミー",
+      "group": "official"
+    },
+    {
+      "id": "set-dm23-rp1",
+      "title": "DM23-RP1デュエル・マスターズTCG　アビス・レボリューション 第1弾 「双竜戦記」",
+      "url": "https://dm.takaratomy.co.jp/product/dm23rp1/",
+      "description": "商品の発売日とカードリスト。",
+      "publisher": "タカラトミー",
+      "group": "official"
+    },
+    {
+      "id": "set-dm25-bd3",
+      "title": "DM25-BD3 デュエル・マスターズTCG ドリーム英雄譚デッキ グレンモルトの書",
+      "url": "https://dm.takaratomy.co.jp/product/dm25bd3/",
+      "description": "商品の発売日とカードリスト。",
+      "publisher": "タカラトミー",
+      "group": "official"
+    },
+    {
+      "id": "set-dm25-sp2",
+      "title": "DM25-SP2 キャラプレミアムデッキ ドラゴン娘になりたくないっ！ はじけろスポーツ！青春☆ワールドカップ!!",
+      "url": "https://dm.takaratomy.co.jp/product/dm25sp2/",
+      "description": "商品の発売日とカードリスト。",
+      "publisher": "タカラトミー",
+      "group": "official"
+    },
+    {
+      "id": "set-dm25-bd2",
+      "title": "DM25-BD2 デュエル・マスターズTCG ドリーム英雄譚デッキ アルカディアスの書",
+      "url": "https://dm.takaratomy.co.jp/product/dm25bd2/",
+      "description": "商品の発売日とカードリスト。",
+      "publisher": "タカラトミー",
+      "group": "official"
+    },
+    {
+      "id": "set-dm25-bd1",
+      "title": "DM25-BD1 デュエル・マスターズTCG ドリーム英雄譚デッキ ボルシャックの書",
+      "url": "https://dm.takaratomy.co.jp/product/dm25bd1/",
+      "description": "商品の発売日とカードリスト。",
+      "publisher": "タカラトミー",
+      "group": "official"
+    },
+    {
+      "id": "set-dm25-sd2",
+      "title": "DM25-SD2 デュエル・マスターズTCG いきなりつよいデッキ 力の王道",
+      "url": "https://dm.takaratomy.co.jp/product/dm25sd2/",
+      "description": "商品の発売日とカードリスト。",
+      "publisher": "タカラトミー",
+      "group": "official"
+    },
+    {
+      "id": "set-dm25-sd1",
+      "title": "DM25-SD1 デュエル・マスターズTCG いきなりつよいデッキ 技の王道",
+      "url": "https://dm.takaratomy.co.jp/product/dm25sd1/",
+      "description": "商品の発売日とカードリスト。",
+      "publisher": "タカラトミー",
+      "group": "official"
+    },
+    {
+      "id": "set-dm25-sp1",
+      "title": "DM25-SP1 キャラプレミアムデッキ 「ドラゴン娘になりたくないっ!」Jack-Pot-Live!! in 桜龍高校",
+      "url": "https://dm.takaratomy.co.jp/product/dm25sp1/",
+      "description": "商品の発売日とカードリスト。",
+      "publisher": "タカラトミー",
+      "group": "official"
+    },
+    {
+      "id": "set-dm24-bd6",
+      "title": "DM24-BD6 デュエル・マスターズTCG エキサイティング・デュエパ・デッキ ツラトゥストラは水晶と語らう",
+      "url": "https://dm.takaratomy.co.jp/product/dm24bd6/",
+      "description": "商品の発売日とカードリスト。",
+      "publisher": "タカラトミー",
+      "group": "official"
+    },
+    {
+      "id": "set-dm24-bd5",
+      "title": "DM24-BD5 デュエル・マスターズTCG エキサイティング・デュエパ・デッキ アセビと異世界フェアリーたち",
+      "url": "https://dm.takaratomy.co.jp/product/dm24bd5/",
+      "description": "商品の発売日とカードリスト。",
+      "publisher": "タカラトミー",
+      "group": "official"
+    },
+    {
+      "id": "set-dm24-bd4",
+      "title": "DM24-BD4 デュエル・マスターズTCG ナイトメア黙示録デッキ バロムの章",
+      "url": "https://dm.takaratomy.co.jp/product/dm24bd4/",
+      "description": "商品の発売日とカードリスト。",
+      "publisher": "タカラトミー",
+      "group": "official"
+    },
+    {
+      "id": "set-dm24-bd3",
+      "title": "DM24-BD3 デュエル・マスターズTCG ドリーム英雄譚デッキ モモキングの書",
+      "url": "https://dm.takaratomy.co.jp/product/dm24bd3/",
+      "description": "商品の発売日とカードリスト。",
+      "publisher": "タカラトミー",
+      "group": "official"
+    },
+    {
+      "id": "set-dm24-sp2",
+      "title": "DM24-SP2 キャラプレミアムデッキ「デュエル・マスターズLOST」誓いの水晶",
+      "url": "https://dm.takaratomy.co.jp/product/dm24sp2/",
+      "description": "商品の発売日とカードリスト。",
+      "publisher": "タカラトミー",
+      "group": "official"
+    },
+    {
+      "id": "set-dm24-bd2",
+      "title": "DM24-BD2 デュエル・マスターズTCG ドリーム英雄譚デッキ ジョニーの書",
+      "url": "https://dm.takaratomy.co.jp/product/dm24bd2/",
+      "description": "商品の発売日とカードリスト。",
+      "publisher": "タカラトミー",
+      "group": "official"
+    },
+    {
+      "id": "set-dm24-bd1",
+      "title": "DM24-BD1 デュエル・マスターズTCG ドリーム英雄譚デッキ ドギラゴンの書",
+      "url": "https://dm.takaratomy.co.jp/product/dm24bd1/",
+      "description": "商品の発売日とカードリスト。",
+      "publisher": "タカラトミー",
+      "group": "official"
+    },
+    {
+      "id": "set-dm24-sp1",
+      "title": "DM24-SP1 デュエル・マスターズTCG キャラプレミアムデッキ「ドラゴン娘になりたくないっ！」 イェーイめっちゃドラゴン!!",
+      "url": "https://dm.takaratomy.co.jp/product/dm24sp1/",
+      "description": "商品の発売日とカードリスト。",
+      "publisher": "タカラトミー",
+      "group": "official"
+    },
+    {
+      "id": "set-dm24-sd2",
+      "title": "DM24-SD2 デュエル・マスターズTCG いきなりつよいデッキ 守りの王道",
+      "url": "https://dm.takaratomy.co.jp/product/dm24sd2/",
+      "description": "商品の発売日とカードリスト。",
+      "publisher": "タカラトミー",
+      "group": "official"
+    },
+    {
+      "id": "set-dm24-sd1",
+      "title": "DM24-SD1 デュエル・マスターズTCG いきなりつよいデッキ 攻めの王道",
+      "url": "https://dm.takaratomy.co.jp/product/dm24sd1/",
+      "description": "商品の発売日とカードリスト。",
+      "publisher": "タカラトミー",
+      "group": "official"
+    },
+    {
+      "id": "set-dm23-bd6",
+      "title": "DM23-BD6 デュエル・マスターズTCG エキサイティング・デュエパ・デッキ 「双極のアカシックZ計画」",
+      "url": "https://dm.takaratomy.co.jp/product/dm23bd6/",
+      "description": "商品の発売日とカードリスト。",
+      "publisher": "タカラトミー",
+      "group": "official"
+    },
+    {
+      "id": "set-dm23-bd5",
+      "title": "DM23-BD5 デュエル・マスターズTCG エキサイティング・デュエパ・デッキ 「不敬なり！真邪眼騎士団」",
+      "url": "https://dm.takaratomy.co.jp/product/dm23bd5/",
+      "description": "商品の発売日とカードリスト。",
+      "publisher": "タカラトミー",
+      "group": "official"
+    },
+    {
+      "id": "set-dm23-bd4",
+      "title": "DM23-BD4 デュエル・マスターズTCG エキサイティング・デュエパ・デッキ 「ドラドラドラゴン龍幻郷」",
+      "url": "https://dm.takaratomy.co.jp/product/dm23bd4/",
+      "description": "商品の発売日とカードリスト。",
+      "publisher": "タカラトミー",
+      "group": "official"
+    },
+    {
+      "id": "set-dm23-bd3",
+      "title": "DM23-BD3 デュエル・マスターズTCG 開発部セレクションデッキ 「水闇自然ハンデス」",
+      "url": "https://dm.takaratomy.co.jp/product/dm23bd3/",
+      "description": "商品の発売日とカードリスト。",
+      "publisher": "タカラトミー",
+      "group": "official"
+    },
+    {
+      "id": "set-dm23-bd2",
+      "title": "DM23-BD2 デュエル・マスターズTCG 開発部セレクションデッキ 「火闇邪王門」",
+      "url": "https://dm.takaratomy.co.jp/product/dm23bd2/",
+      "description": "商品の発売日とカードリスト。",
+      "publisher": "タカラトミー",
+      "group": "official"
+    },
+    {
+      "id": "set-dm23-sd3",
+      "title": "DM23-SD3 デュエル・マスターズTCG スタートWINデッキ 革命・アメイジン・マジック",
+      "url": "https://dm.takaratomy.co.jp/product/dm23sd3/",
+      "description": "商品の発売日とカードリスト。",
+      "publisher": "タカラトミー",
+      "group": "official"
+    },
+    {
+      "id": "set-dm23-bd1",
+      "title": "DM23-BD1 デュエル・マスターズTCG レジェンドスーパーデッキ 禁王創来",
+      "url": "https://dm.takaratomy.co.jp/product/dm23bd1/",
+      "description": "商品の発売日とカードリスト。",
+      "publisher": "タカラトミー",
+      "group": "official"
+    },
+    {
+      "id": "set-dm23-sd2",
+      "title": "DM23-SD2 デュエル・マスターズTCG スタートWINデッキ 聖沌・クノイチ・チェンジ",
+      "url": "https://dm.takaratomy.co.jp/product/dm23sd2/",
+      "description": "商品の発売日とカードリスト。",
+      "publisher": "タカラトミー",
+      "group": "official"
+    },
+    {
+      "id": "set-dm23-sp1",
+      "title": "DM23-SP1 デュエル・マスターズTCG スタートWIN・スーパーデッキ 深淵の邪襲",
+      "url": "https://dm.takaratomy.co.jp/product/dm23sp1/",
+      "description": "商品の発売日とカードリスト。",
+      "publisher": "タカラトミー",
+      "group": "official"
+    },
+    {
+      "id": "set-dm23-sd1",
+      "title": "DM23-SD1 デュエル・マスターズTCG スタートWINデッキ 竜軍・オブ・ボルシャック",
+      "url": "https://dm.takaratomy.co.jp/product/dm23sd1/",
+      "description": "商品の発売日とカードリスト。",
+      "publisher": "タカラトミー",
+      "group": "official"
+    },
+    {
+      "id": "set-dm23rp4x",
+      "title": "DM23RP4X 商品情報",
+      "url": "https://dm.takaratomy.co.jp/product/dm23rp4x/",
+      "group": "official",
+      "publisher": "タカラトミー",
+      "description": "カードの収録商品と商品発売日の確認。"
+    },
+    {
+      "id": "event-dmscs06-fukuoka",
+      "title": "超CSⅥ福岡（オリジナル）",
+      "url": "https://dm.takaratomy.co.jp/coverage/dmscs06a_decklist/",
+      "publisher": "タカラトミー",
+      "group": "official",
+      "description": "TOP8・個人戦のメインデッキ。公開リストの枚数を照合して使用しました。"
+    },
+    {
+      "id": "event-dmscs09-niigata",
+      "title": "超CSⅨ新潟（オリジナル）",
+      "url": "https://dm.takaratomy.co.jp/coverage/dmscs09a_deck/",
+      "publisher": "タカラトミー",
+      "group": "official",
+      "description": "TOP4チーム・選手ごとのデッキのメインデッキ。公開リストの枚数を照合して使用しました。"
+    },
+    {
+      "id": "event-dmscs09-fukuoka",
+      "title": "超CSⅨ福岡（アドバンス）",
+      "url": "https://dm.takaratomy.co.jp/coverage/dmscs09b_deck/",
+      "publisher": "タカラトミー",
+      "group": "official",
+      "description": "TOP8・個人戦のメインデッキ。公開リストの枚数を照合して使用しました。"
+    }
+  ],
+  "combinationRestrictions": [
+    {
+      "id": "romanesque-earth",
+      "cardIds": [
+        "record-0695ce47e05410",
+        "mother-earth"
+      ],
+      "kind": "deck",
+      "effectiveOn": "2007-11-23",
+      "endedOn": "2009-04-15",
+      "sourceIds": [
+        "reg-history-202612"
+      ]
+    },
+    {
+      "id": "romanesque-vines",
+      "cardIds": [
+        "record-0695ce47e05410",
+        "record-0375e4b7ee4a12"
+      ],
+      "kind": "deck",
+      "effectiveOn": "2007-11-23",
+      "endedOn": "2009-04-15",
+      "sourceIds": [
+        "reg-history-202612"
+      ]
+    },
+    {
+      "id": "diabolos-vice",
+      "cardIds": [
+        "record-a31816bb181ba0",
+        "record-1974c7ae3fbfc5"
+      ],
+      "kind": "superdimensional",
+      "effectiveOn": "2011-07-23",
+      "endedOn": "2014-03-15",
+      "sourceIds": [
+        "reg-history-202612"
+      ]
+    },
+    {
+      "id": "zorge-blade",
+      "cardIds": [
+        "record-0d71b8eec4d1bd",
+        "record-e1bb6970e6a11e"
+      ],
+      "kind": "superdimensional",
+      "effectiveOn": "2012-08-11",
+      "endedOn": "2017-01-30",
+      "sourceIds": [
+        "reg-history-202612"
+      ]
+    },
+    {
+      "id": "batrai-molt",
+      "cardIds": [
+        "record-bb0115bed1c5b2",
+        "record-f6667b2acfdc74"
+      ],
+      "kind": "superdimensional",
+      "effectiveOn": "2018-03-01",
+      "endedOn": "2020-12-18",
+      "sourceIds": [
+        "reg-history-202612"
+      ]
+    },
+    {
+      "id": "momoking-jo",
+      "cardIds": [
+        "record-53063188bda3c5",
+        "record-e6632d0df9a7f6"
+      ],
+      "kind": "deck",
+      "effectiveOn": "2022-08-15",
+      "endedOn": null,
+      "sourceIds": [
+        "reg-current",
+        "reg-history-202612"
+      ]
+    }
+  ]
+}
